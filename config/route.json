@@ -1,0 +1,20 @@
+{
+  "stations": [
+    {"id": "Bengaluru", "type": "endpoint", "chargers": 0},
+    {"id": "A", "type": "charging", "chargers": 1},
+    {"id": "B", "type": "charging", "chargers": 1},
+    {"id": "C", "type": "charging", "chargers": 1},
+    {"id": "D", "type": "charging", "chargers": 1},
+    {"id": "Kochi", "type": "endpoint", "chargers": 0}
+  ],
+  "segments": [
+    {"from": "Bengaluru", "to": "A", "distance_km": 100},
+    {"from": "A", "to": "B", "distance_km": 120},
+    {"from": "B", "to": "C", "distance_km": 100},
+    {"from": "C", "to": "D", "distance_km": 120},
+    {"from": "D", "to": "Kochi", "distance_km": 100}
+  ],
+  "bus_speed_kmh": 60,
+  "battery_range_km": 240,
+  "charging_time_min": 25
+}
